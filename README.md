@@ -1,19 +1,20 @@
-# Calculateur-d-empreinte-carbonne
-ceci est un calculateur d'empreinte Carbonne pour entreprise de logistique pour camion transporteurs, il calcule le poids des palettes et le nombre de kilomètre a parcourir et avec un facteur Carbonne fait une équation donnant le résultat et sa formule. 
+# Calculateur d'empreinte carbone
 
-Ouvrir Calculateur : CalculateurCarbone.exe
+Ceci est un calculateur d'empreinte carbone pour les entreprises de logistique et les camions transporteurs. Il calcule le poids des palettes et le nombre de kilomètres à parcourir, puis, à l'aide d'un facteur d'émission carbone, effectue le calcul et affiche le résultat ainsi que sa formule.
 
-écrire deux (ou plus) point d’adresse
-appuyer sur ajouté (ou entré) entre chaque adresses
-faire obtenir la distance de l'itinéraire
-mettre poids en kg ou en Tonne
-choisir poids d'empreinte carbone 86g, 183g, 1099 ou personnalisé
-puis calculé
+Ouvrir le calculateur : CalculateurCarbone.exe
 
-Bouton réinitialisé pour tout retiré
-Bouton vidé les cache pour... bah vidé les caches
+1. Saisir deux points d'adresse (ou plus).
+2. Appuyer sur « Ajouter » (ou « Entrée ») entre chaque adresse.
+3. Obtenir la distance de l'itinéraire.
+4. Indiquer le poids en kg ou en tonnes.
+5. Choisir le facteur d'émission : 86 g, 183 g, 1 099 g ou personnalisé.
+6. Cliquer sur « Calculer ».
 
-si erreur ou bug redémarré l'application. sinon redémarré le pc.
-réinstallé appli via : https://github.com/Lenedas/Calculateur-d-empreinte-carbonne
+Bouton « Réinitialiser » : permet de tout effacer.
+Bouton « Vider le cache » : permet de vider les caches.
 
-sinon me contacter par mail : lenedasalt@gmail.com
+En cas d'erreur ou de bug, redémarrer l'application. Si le problème persiste, redémarrer le PC.
+Pour réinstaller l'application : https://github.com/Lenedas/Calculateur-d-empreinte-carbonne
+
+Sinon, me contacter par mail : lenedasalt@gmail.com
